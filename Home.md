@@ -9,17 +9,16 @@ Saltar o maior número de edifícios possíveis.
 ## Diagrama de navegação
  
 1.
-| Splash Scene | 
-| ------------ |
+1.| Splash Scene | 
+  | ------------ |
 
-2.
-| Menu         | 
-| ------------ |
+2.| Menu         | 
+  | ------------ |
   
-| Menu           | Function      |
-| -------------  | ------------- |
-| Play           | Iniciar o jogo|
-| Preferences    | On/off áudio  |
+  | Menu           | Function      |
+  | -------------  | ------------- |
+  | Play           | Iniciar o jogo|
+  | Preferences    | On/off áudio  |
 | Credits        | Autorias      |
 | Exit           | Sair do jogo  |
 
