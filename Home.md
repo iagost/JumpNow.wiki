@@ -9,7 +9,7 @@ Saltar o maior número de edifícios possíveis.
 ## Diagrama de navegação
  
 1.
-| Menu | 
+| Splash Scene | 
 | ------------ |
 
 2.
