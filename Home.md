@@ -6,5 +6,20 @@ Quando criança, um jovem tinha como principal diversão saltar e subir coisas e
 ## Objetivos
 Saltar o maior número de edifícios possíveis.
 
+## Diagrama de navegação
+ 
 1.
+| Menu | 
+| ------------ |
+
+2.
+| Menu         | 
+| ------------ |
+  
+| Menu           | Function      |
+| -------------  | ------------- |
+| Play           | Iniciar o jogo|
+| Preferences    | On/off áudio  |
+| Credits        | Autorias      |
+| Exit           | Sair do jogo  |
 
